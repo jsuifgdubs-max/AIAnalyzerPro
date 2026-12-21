@@ -2,7 +2,7 @@ import os,json,math,statistics,threading,urllib.request,urllib.parse
 from http.server import BaseHTTPRequestHandler,HTTPServer
 import telebot
 from telebot.types import InlineKeyboardMarkup,InlineKeyboardButton,WebAppInfo
-TOKEN=os.getenv("BOT_TOKEN","").strip()
+TOKEN=os.getenv("BOT_TOKEN","").replace(" ","").replace("\n","")
 URL=os.getenv("WEBAPP_URL") or os.getenv("RENDER_EXTERNAL_URL","")
 bot=telebot.TeleBot(TOKEN)
 CATS={
